@@ -1,0 +1,14 @@
+{
+  "name": "shamrezphotos-vercel",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vercel serverless image and video hosting backed by Cloudflare R2",
+  "scripts": { "start": "vercel dev" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.800.0",
+    "@aws-sdk/s3-request-presigner": "^3.800.0",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": { "vercel": "^41.6.2" }
+}
